@@ -48,7 +48,7 @@ export function render() {
     case 'grammar': view = unitView(decodeURIComponent(arg || '')); tab = 'practice'; break;
     case 'drill': view = drillView(); fullScreen = true; break;
     case 'you': view = youView(); break;
-    case 'read': view = readView(); break;
+    case 'read': view = readView(arg); break;
     case 'text': view = textView(decodeURIComponent(arg || '')); tab = 'read'; break;
     default: view = todayView(); tab = 'today';
   }

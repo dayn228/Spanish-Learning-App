@@ -46,7 +46,7 @@ Plain ES modules loaded by `index.html`. No framework: views build DOM with the 
 | `#practice` | `practice.js` | mistakes, listening, verb trainer, grammar units |
 | `#grammar/<unitId>` | `unit.js` | a unit's explanation and buttons |
 | `#drill` | `drill.js` | any exercise set (practice, test-out, review, verbs, mistakes, listening) |
-| `#read`, `#text/<id>` | `read.js`, `text.js` | text list, the reader |
+| `#read`, `#read/archive`, `#text/<id>` | `read.js`, `text.js` | texts still to read, the archive of finished ones, the reader |
 | `#you` | `you.js` | stats, focus, appearance, photo, Drive and AI, backup file |
 
 ### Modules (`js/`)

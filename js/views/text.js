@@ -127,7 +127,7 @@ export function textView(id) {
   }
 
   root.append(...[
-    h('a', { href: '#read', class: 'btn btn-ghost', style: { marginLeft: '-8px' }, onclick: () => { stopSpeaking(); stopReading = null; } }, icon(ICONS.back, 18), 'Read'),
+    h('a', { href: state.reading[text.id]?.done ? '#read/archive' : '#read', class: 'btn btn-ghost', style: { marginLeft: '-8px' }, onclick: () => { stopSpeaking(); stopReading = null; } }, icon(ICONS.back, 18), 'Read'),
     h('div', { class: 'small muted', style: { marginTop: '4px' } }, `${text.level} · ${text.en}`),
     h('h1', { lang: 'es', style: { marginTop: '2px' } }, text.title),
     h('div', { class: 'row', style: { marginTop: '16px', flexWrap: 'wrap' } },

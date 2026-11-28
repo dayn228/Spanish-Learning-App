@@ -53,7 +53,10 @@ export function startDrill(spec) {
     items = pickExercises(state.grammar, unit, spec.count || (spec.kind === 'review' ? 5 : 10)).map((ex) => ({ ex }));
   }
   drill = { ...spec, unit, items, pos: 0, points: [], startedAt: Date.now(), startScore: unit ? unitStatus(state.grammar, unit.id).score : 0 };
-  location.hash = '#drill';
+  // Chained drills (grammar → listening) are already on #drill: setting the same hash fires no
+  // hashchange, so the screen would never redraw. Ask for the redraw ourselves.
+  if (location.hash === '#drill') window.dispatchEvent(new HashChangeEvent('hashchange'));
+  else location.hash = '#drill';
 }
 
 export function drillView() {
