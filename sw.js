@@ -7,7 +7,7 @@
   until a running session or drill has ended.
 */
 
-const VERSION = '0d09478124';
+const VERSION = '304ff0cbf9';
 const FILES = [
   "./",
   "./css/app.css",

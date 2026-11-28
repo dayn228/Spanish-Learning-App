@@ -69,12 +69,12 @@ export function rich(text) {
 function feedback(points, kind, correct, extra) {
   const cls = points >= 1 ? 'good' : points > 0 ? 'close' : 'bad';
   const title = points >= 1 ? 'Correct.' : kind === 'article' ? 'Almost: check the article.' : kind === 'accent-key' ? 'Almost: the accent changes the word.' : points > 0 ? 'Partly right.' : 'Not quite.';
-  const slip = points >= 1 && (kind === 'accent' || kind === 'article');
+  const slip = points >= 1 && (kind === 'accent' || kind === 'article' || kind === 'typo');
   return h('div', { class: `feedback ${cls}` },
     points >= 1 ? icon(ICONS.check, 20) : points === 0 ? icon(ICONS.close, 20) : null,
     h('div', {},
       h('b', {}, title),
-      slip && correct ? h('div', { class: 'small' }, kind === 'accent' ? 'Mind the accent: ' : 'Mind the article: ', h('span', { class: 'es' }, correct)) : null,
+      slip && correct ? h('div', { class: 'small' }, kind === 'accent' ? 'Mind the accent: ' : kind === 'typo' ? 'Small typo; the spelling is: ' : 'Mind the article: ', h('span', { class: 'es' }, correct)) : null,
       points < 1 && correct ? h('div', {}, 'Answer: ', h('span', { class: 'es' }, correct)) : null,
       extra.why ? h('div', { class: 'small', style: { marginTop: '4px' } }, rich(extra.why)) : null,
       extra.en ? h('div', { class: 'small muted', style: { marginTop: '4px' } }, extra.en) : null));

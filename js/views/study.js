@@ -210,10 +210,10 @@ function produceCard(word, item, next) {
     if (r === 'right') {
       g = fast ? EASY : GOOD;
       box = h('div', { class: 'feedback good' }, icon(ICONS.check, 20), h('div', {}, h('b', {}, 'Correct. '), h('span', { class: 'es' }, word.es)));
-    } else if (r === 'accent') {
+    } else if (r === 'accent' || r === 'typo') {
       g = GOOD;
       box = h('div', { class: 'feedback good' }, icon(ICONS.check, 20), h('div', {},
-        h('b', {}, 'Correct. '), 'Mind the accent: ', h('span', { class: 'es' }, word.es)));
+        h('b', {}, 'Correct. '), r === 'accent' ? 'Mind the accent: ' : 'Small typo; the spelling is: ', h('span', { class: 'es' }, word.es)));
     } else if (r === 'article' || r === 'accent-key') {
       // The article carries the gender, and some accents change the word: close, but not yet known.
       g = HARD;

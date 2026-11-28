@@ -4,6 +4,7 @@
   Result: 'right'  exact (ignoring case, punctuation and extra spaces)
           'accent' right letters, wrong or missing accents (á é í ó ú ü ñ)
           'accent-key' the same, but the accent changes the word (llego/llegó, el/él, esta/está)
+          'typo'   one small slip inside one longer word (ventnaa, preupuesto), see typoMatch
           'article' right word, missing or wrong article (el/la/los/las/un/una)
           'wrong'
 */
@@ -50,10 +51,40 @@ export function accentChangesWord(got, want) {
   });
 }
 
+/*
+  Typos: forgive ONE slip (a missing, extra, wrong or swapped letter) in ONE word of five or more
+  letters, but never in its last two letters: Spanish endings carry the grammar (hablo/habla,
+  llego/llegó, bonito/bonita), so a slip there is a real mistake. Accents are ignored here.
+*/
+export function typoMatch(got, want) {
+  const a = stripAccents(got).split(' '), b = stripAccents(want).split(' ');
+  if (a.length !== b.length) return false;
+  let slips = 0;
+  for (let i = 0; i < a.length; i++) {
+    if (a[i] === b[i]) continue;
+    if (++slips > 1 || b[i].length < 5 || !oneEdit(a[i], b[i])) return false;
+    const end = (w) => w.slice(-2);
+    if (end(a[i]) !== end(b[i])) return false;
+  }
+  return slips === 1;
+}
+
+/** Exactly one insertion, deletion, substitution or swap of neighbours (Damerau distance 1). */
+function oneEdit(x, y) {
+  if (Math.abs(x.length - y.length) > 1) return false;
+  let i = 0;
+  while (i < x.length && i < y.length && x[i] === y[i]) i++;
+  if (x.length === y.length) {
+    if (x.slice(i + 1) === y.slice(i + 1)) return true;                                  // substitution
+    return x[i] === y[i + 1] && x[i + 1] === y[i] && x.slice(i + 2) === y.slice(i + 2);  // swap
+  }
+  return x.length > y.length ? x.slice(i + 1) === y.slice(i) : x.slice(i) === y.slice(i + 1);
+}
+
 /* Optional subject pronouns at the start: "Yo estoy cansado" = "Estoy cansado". */
 const SUBJECT = /^(yo|tú|él|ella|usted|nosotros|nosotras|vosotros|vosotras|ellos|ellas|ustedes)\s+/;
 
-export function checkAnswer(input, answer, { dropPronoun = false } = {}) {
+export function checkAnswer(input, answer, { dropPronoun = false, typos = true } = {}) {
   const got = normalise(input);
   if (!got) return 'wrong';
   const options = alternatives(answer);
@@ -73,6 +104,7 @@ export function checkAnswer(input, answer, { dropPronoun = false } = {}) {
   const bare = (s) => s.replace(ARTICLES, '');
   if (options.some((o) => bare(o) === bare(got) && bare(o) !== o)) return 'article';
   if (options.some((o) => stripAccents(bare(o)) === stripAccents(bare(got)) && bare(o) !== o)) return 'article';
+  if (typos && options.some((o) => typoMatch(got, o))) return 'typo';
   return 'wrong';
 }
 
@@ -85,6 +117,7 @@ export function checkAnswer(input, answer, { dropPronoun = false } = {}) {
 export function pointsFor(result, { strictArticles = false } = {}) {
   if (result === 'right' || result === 'accent') return 1;
   if (result === 'accent-key') return 0.5;
+  if (result === 'typo') return 1;
   if (result === 'article') return strictArticles ? 0.5 : 1;
   return 0;
 }
@@ -99,7 +132,9 @@ export function pointsFor(result, { strictArticles = false } = {}) {
 */
 export function gradeAnswer(input, answer, ex = {}) {
   if (ex.type === 'error' && ex.q && normalise(input) === normalise(ex.q)) return { points: 0, kind: 'wrong' };
-  const kind = checkAnswer(input, answer, { dropPronoun: ex.type === 'translate' || ex.type === 'transform' });
+  // No typo leeway where the spelling is the point: verb forms, and finding the mistake.
+  const typos = !['conj', 'table', 'error'].includes(ex.type);
+  const kind = checkAnswer(input, answer, { dropPronoun: ex.type === 'translate' || ex.type === 'transform', typos });
   const strictArticles = (ex.tags || []).some((t) => String(t).startsWith('article'));
   if (kind === 'accent' && (ex.type === 'conj' || ex.type === 'table')) return { points: 0.5, kind: 'accent-key' };
   return { points: pointsFor(kind, { strictArticles }), kind };
@@ -127,14 +162,15 @@ export function wordDiff(input, expected) {
   const shown = String(expected).replace(/[¿¡]/g, '').split(/\s+/).filter(Boolean);
   const exp = words(expected);
   const got = words(input);
-  // Longest common subsequence of words.
+  // Longest common subsequence of words; a word with one small slip (5+ letters, ending intact) counts.
+  const same = (x, y) => x === y || (y.length >= 5 && x.slice(-2) === y.slice(-2) && oneEdit(x, y));
   const L = Array.from({ length: exp.length + 1 }, () => new Array(got.length + 1).fill(0));
   for (let i = exp.length - 1; i >= 0; i--)
     for (let j = got.length - 1; j >= 0; j--)
-      L[i][j] = exp[i] === got[j] ? L[i + 1][j + 1] + 1 : Math.max(L[i + 1][j], L[i][j + 1]);
+      L[i][j] = same(got[j], exp[i]) ? L[i + 1][j + 1] + 1 : Math.max(L[i + 1][j], L[i][j + 1]);
   const ok = new Array(exp.length).fill(false);
   for (let i = 0, j = 0; i < exp.length && j < got.length;) {
-    if (exp[i] === got[j]) { ok[i] = true; i++; j++; }
+    if (same(got[j], exp[i])) { ok[i] = true; i++; j++; }
     else if (L[i + 1][j] >= L[i][j + 1]) i++;
     else j++;
   }

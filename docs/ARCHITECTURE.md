@@ -127,6 +127,9 @@ a banner.
   translate/transform a leading subject pronoun is optional (Yo estoy cansado). Typing an
   `error` exercise's faulty sentence back unchanged is wrong. Reorder `a` may list several
   orders. In typing practice an article or meaning-changing accent slip is graded Hard.
+  **Typos** (`typoMatch`): one slip (missing, extra, wrong or swapped letter) in one word of 5+
+  letters is right with a note, but never in the last two letters (endings carry the grammar)
+  and never in verb trainer, tables or find-the-mistake. Dictation forgives the same per word.
 - **Verb trainer:** present always; preterite unlocks after a set in `u10`, imperfect
   after `u12` (`TENSE_UNITS` in `views/drill.js`).
 - **Level estimate** (`refill.js`): A1 until all A1 units are mastered, then A2, B1, B2.

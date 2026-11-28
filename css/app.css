@@ -1,7 +1,10 @@
 /* Layout and components. Values come from tokens.css. */
 
 * { box-sizing: border-box; }
-html, body { margin: 0; background: var(--ivory); color: var(--slate); }
+/* The page colour is on html only: body stays transparent so the glitter and photo layers
+   (z-index -1, see themes.css) show through without a stacking context on #app. */
+html { background: var(--ivory); }
+html, body { margin: 0; color: var(--slate); }
 body {
   font-family: var(--sans);
   font-size: 17px;
@@ -269,7 +272,7 @@ p { margin: 0; }
 .legend .w.new { text-decoration: underline 1.5px dotted var(--dot-new); text-underline-offset: 4px; }
 .sheet-wrap { position: fixed; inset: 0; z-index: 30; background: var(--scrim); display: flex; align-items: flex-end; justify-content: center; }
 .sheet-wrap[hidden] { display: none; }
-.sheet { width: 100%; max-width: 560px; background: var(--white); border-radius: 28px 28px 0 0; padding: 18px 24px calc(var(--safe-bottom) + 24px); box-shadow: 0 -4px 24px rgba(20,20,19,.08); max-height: 75dvh; overflow-y: auto; }
+.sheet { width: 100%; max-width: 560px; background: var(--white); border-radius: 28px 28px 0 0; padding: 18px 24px calc(var(--safe-bottom) + 24px); box-shadow: 0 -4px 24px rgba(20,20,19,.08); max-height: 75dvh; overflow-y: auto; -webkit-overflow-scrolling: touch; overscroll-behavior: contain; }
 .sheet-word { font-size: 32px; }
 .sheet-meaning { font-size: 19px; margin-top: 6px; }
 .sheet-sentence { margin-top: 18px; padding-top: 14px; border-top: 0.5px solid var(--line); font-family: var(--serif); font-size: 17px; line-height: 1.5; }

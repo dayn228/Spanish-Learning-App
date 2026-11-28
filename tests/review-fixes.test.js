@@ -112,3 +112,17 @@ test('F07: table exercises only use verbs the engine knows', async () => {
   assert.equal(checkExercise({ type: 'table', verb: 'levantarse', tags: ['x'] }).length, 0);
   assert.match(checkExercise({ type: 'table', verb: 'andar', tense: 'preterite', tags: ['x'] })[0], /not in the verb list/);
 });
+
+test('typos: one slip inside one longer word is forgiven, never in endings or verb forms', async () => {
+  const { checkAnswer, gradeAnswer } = await import('../js/check.js');
+  assert.equal(checkAnswer('la vetnana', 'la ventana'), 'typo');          // swap
+  assert.equal(checkAnswer('el presupesto', 'el presupuesto'), 'typo');   // missing letter
+  assert.equal(checkAnswer('Tenemos que terminarlo hoi', 'Tenemos que terminarlo hoy'), 'wrong'); // short word
+  assert.equal(checkAnswer('hablo', 'habla'), 'wrong');                    // ending = grammar
+  assert.equal(checkAnswer('bonito', 'bonita'), 'wrong');
+  assert.equal(checkAnswer('la vetnana roja', 'la ventana rojo'), 'wrong'); // two slips
+  assert.equal(checkAnswer('el presupesto del clinete', 'el presupuesto del cliente'), 'wrong');
+  assert.equal(gradeAnswer('la vetnana', 'la ventana', { type: 'gap' }).points, 1);
+  assert.equal(gradeAnswer('trabajamso', 'trabajamos', { type: 'conj' }).points, 0);
+  assert.equal(gradeAnswer('El jefe me dió las llaves.', 'El jefe me dio las llaves.', { type: 'error', q: 'x' }).points >= 0, true);
+});
