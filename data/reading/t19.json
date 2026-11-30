@@ -1,0 +1,182 @@
+{
+ "title": "Antes de compartir una noticia",
+ "en": "Before sharing a news story",
+ "level": "A2",
+ "topic": "news",
+ "paragraphs": [
+  [
+   [
+    "El viernes por la tarde, Dani recibe un mensaje en el móvil.",
+    "On Friday afternoon, Dani gets a message on his mobile."
+   ],
+   [
+    "Un amigo le envía una foto de una estación llena de gente.",
+    "A friend sends him a photo of a crowded station."
+   ],
+   [
+    "Debajo de la foto, alguien dice que no hay trenes durante todo el fin de semana.",
+    "Below the photo, someone says there are no trains all weekend."
+   ],
+   [
+    "Dani tiene un billete para el sábado y quiere saber si puede viajar.",
+    "Dani has a ticket for Saturday and wants to know whether he can travel."
+   ]
+  ],
+  [
+   [
+    "Primero, mira la foto con atención.",
+    "First, he looks at the photo carefully."
+   ],
+   [
+    "Ve el nombre de la estación en un cartel, pero en la imagen no aparece ninguna fecha.",
+    "He sees the station name on a sign, but there is no date in the picture."
+   ],
+   [
+    "Le pregunta a su amigo de dónde ha sacado la foto.",
+    "He asks his friend where he got the photo."
+   ],
+   [
+    "Su amigo le cuenta que se la han enviado en otro grupo.",
+    "His friend tells him someone sent it to him in another group."
+   ]
+  ],
+  [
+   [
+    "Entonces Dani busca la noticia en la web de un periódico local.",
+    "Dani then looks for the story on a local newspaper's website."
+   ],
+   [
+    "Encuentra la misma foto en un artículo del año pasado.",
+    "He finds the same photo in an article from last year."
+   ],
+   [
+    "El artículo explica que hubo un problema durante unas obras en la estación.",
+    "The article explains that there was a problem during some work at the station."
+   ]
+  ],
+  [
+   [
+    "A continuación, Dani abre la página de la compañía de trenes.",
+    "Next, Dani opens the train company's website."
+   ],
+   [
+    "Hay un aviso para el sábado, pero solo afecta a los trenes de otra línea.",
+    "There is a notice for Saturday, but it only affects trains on a different line."
+   ],
+   [
+    "Su tren sigue en el horario y todavía quedan plazas.",
+    "His train is still on the timetable and there are seats left."
+   ]
+  ],
+  [
+   [
+    "Dani manda al grupo el enlace al aviso y explica que la foto es antigua.",
+    "Dani sends the group a link to the notice and explains that the photo is old."
+   ],
+   [
+    "Su amigo le da las gracias porque también tiene que coger un tren el sábado.",
+    "His friend thanks him because he also has to catch a train on Saturday."
+   ],
+   [
+    "Al día siguiente, Dani sale de casa con tiempo y vuelve a comprobar el horario antes de ir a la estación.",
+    "The next day, Dani leaves home with time to spare and checks the timetable again before heading to the station."
+   ]
+  ],
+  [
+   [
+    "En la estación, mira la pantalla y ve que su tren sale a la hora prevista.",
+    "At the station, he looks at the screen and sees that his train is leaving on time."
+   ],
+   [
+    "Mientras espera, guarda en el móvil la página donde ha encontrado el horario.",
+    "While he waits, he bookmarks on his mobile the page where he found the timetable."
+   ]
+  ],
+  [
+   [
+    "En el andén, reconoce el cartel que salía en la foto del mensaje.",
+    "On the platform, he recognises the sign from the photo in the message."
+   ]
+  ]
+ ],
+ "questions": [
+  {
+   "q": "¿Cuándo piensa viajar Dani?",
+   "options": [
+    "El viernes.",
+    "El domingo.",
+    "El sábado."
+   ],
+   "a": 2
+  },
+  {
+   "q": "¿Qué información falta en la foto?",
+   "options": [
+    "La fecha.",
+    "El nombre de la estación.",
+    "El nombre de la ciudad."
+   ],
+   "a": 0
+  },
+  {
+   "q": "¿Dónde encuentra Dani la misma foto?",
+   "options": [
+    "En un billete antiguo.",
+    "En un artículo del año pasado.",
+    "En el horario de trenes."
+   ],
+   "a": 1
+  },
+  {
+   "q": "¿A qué trenes afecta el aviso?",
+   "options": [
+    "A todos los trenes del fin de semana.",
+    "Al tren de Dani.",
+    "A los trenes de otra línea."
+   ],
+   "a": 2
+  },
+  {
+   "q": "¿Qué manda Dani al grupo?",
+   "options": [
+    "Una foto nueva de la estación.",
+    "El enlace al aviso.",
+    "Un billete de tren."
+   ],
+   "a": 1
+  }
+ ],
+ "glossary": {
+  "llena": [
+   "lleno de gente",
+   "crowded (in «llena de gente»)"
+  ],
+  "gente": [
+   "lleno de gente",
+   "crowded (in «llena de gente»)"
+  ],
+  "aparece": [
+   "aparecer",
+   "to appear"
+  ],
+  "obras": [
+   "la obra",
+   "works (in «unas obras»)"
+  ],
+  "aviso": [
+   "el aviso",
+   "notice (in «un aviso»)"
+  ],
+  "quedan": [
+   "quedar plazas",
+   "to have seats left (in «quedan plazas»)"
+  ],
+  "plazas": [
+   "quedar plazas",
+   "to have seats left (in «quedan plazas»)"
+  ]
+ },
+ "practice": true,
+ "id": "t19",
+ "note": "Written for the app (drafted with ChatGPT, checked)."
+}

@@ -121,10 +121,14 @@ TEXTS
 }
 - One sentence per pair. Lengths: A2 250–350 words, B1 450–650, B2 600–800.
 - 5–6 questions in Spanish, 3 options each, "a" = index of the right one.
-- "glossary": every word a learner at that level might not know, keyed by the exact lower-case form
-  in the text → [dictionary form (nouns with article), meaning in this sentence]. Aim for 40–80 entries.
+- "glossary": keys are SINGLE words exactly as they appear in the text, lower case ("viviendas",
+  "construyó"), never phrases: the app looks words up one at a time. Value: [dictionary form (nouns with
+  article), meaning in this sentence]. Include every word a learner at that level might not know,
+  including verb forms and names: aim for 80–150 entries for B1, 50–90 for A2.
 - "practice": true for texts you wrote (always, unless told otherwise).
-- If the text is based on facts from a real source, add "source": {"name": "…", "url": "https://…"}.
+- If the text is based on facts from a real source, add "source": {"name": "…", "url": "https://…"} with the
+  main source. Never put "Fuente:" lines or URLs inside "paragraphs".
+- Only use facts you are sure of; leave out any figure you cannot attribute to the source.
 
 Before answering, check: valid JSON (double quotes, no trailing commas, no comments), every exercise has
 "unit" and "tags" from the list, every "reorder" uses exactly the words of "a", every gap has one ___ .

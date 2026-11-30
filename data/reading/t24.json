@@ -1,0 +1,204 @@
+{
+ "title": "Una noche electoral en televisión",
+ "en": "An election night on television",
+ "level": "B1",
+ "topic": "politics",
+ "paragraphs": [
+  [
+   [
+    "El 28 de octubre de 1982, España celebró unas elecciones generales que cambiaron quién gobernaba el país.",
+    "On 28 October 1982, Spain held a general election that changed who governed the country."
+   ],
+   [
+    "El Partido Socialista Obrero Español, dirigido por Felipe González, obtuvo 202 escaños en el Congreso de los Diputados.",
+    "The Spanish Socialist Workers' Party, led by Felipe González, won 202 seats in the Congress of Deputies."
+   ],
+   [
+    "Era una mayoría absoluta, de modo que el grupo socialista disponía de suficientes escaños para apoyar por sí solo la investidura de su candidato.",
+    "It had an absolute majority, so the Socialist group held enough seats to back its candidate for prime minister on its own."
+   ],
+   [
+    "Alianza Popular y el Partido Demócrata Popular se presentaron juntos y quedaron en segundo lugar con 107 escaños.",
+    "Popular Alliance and the People's Democratic Party stood together and came second with 107 seats."
+   ]
+  ],
+  [
+   [
+    "Aquel día, TVE preparó un programa especial para seguir el recuento y explicar los resultados.",
+    "That day, Spanish public television prepared a special programme to follow the count and explain the results."
+   ],
+   [
+    "En una grabación del archivo de RTVE, el periodista Ladislao Azcona presenta los resultados finales desde Torrespaña.",
+    "In a recording from the RTVE archive, journalist Ladislao Azcona presents the final results from Torrespaña."
+   ],
+   [
+    "Cuarenta años después, RTVE volvió a poner el programa a disposición del público en internet.",
+    "Forty years later, RTVE made the programme available to the public again online."
+   ],
+   [
+    "El vídeo permite ver cómo se presentaban los resultados en televisión mucho antes de que el público pudiera consultarlos en el móvil.",
+    "The video shows how election results were presented on television long before the public could check them on their phones."
+   ]
+  ],
+  [
+   [
+    "Para entender lo que cuenta un programa así, conviene distinguir tres cifras que responden a preguntas diferentes.",
+    "To understand what a programme like this is telling us, it helps to distinguish three figures that answer different questions."
+   ],
+   [
+    "El porcentaje de participación indica qué parte de las personas con derecho a voto acudió a votar.",
+    "The turnout percentage shows what proportion of people entitled to vote did so."
+   ],
+   [
+    "El porcentaje de votos de cada candidatura permite comparar el apoyo que recibió en las urnas.",
+    "Each list's vote share lets us compare the support it received at the ballot box."
+   ],
+   [
+    "El número de escaños indica cuántos puestos tendrá cada candidatura en el Congreso.",
+    "The number of seats shows how many places each list will have in Congress."
+   ],
+   [
+    "Para saber si un partido puede sacar adelante una investidura con sus propios diputados, esta última cifra es la que hay que mirar.",
+    "To see whether a party can secure the election of a prime minister with its own MPs, the last figure is the one to look at."
+   ]
+  ],
+  [
+   [
+    "También importa saber en qué momento del recuento se publican los datos.",
+    "It also matters at what stage of the count the figures are published."
+   ],
+   [
+    "Imagina que se han contado los votos de un pueblo, pero todavía falta contar los de la ciudad más grande de la provincia.",
+    "Imagine that the votes from a village have been counted, but those from the province's largest city are still to be counted."
+   ],
+   [
+    "La primera cifra sirve para ver cómo va el recuento, aunque el resultado puede cambiar cuando se incorporen más votos.",
+    "The first figure shows how the count is progressing, although the result may change as more votes are added."
+   ],
+   [
+    "Por eso, al comparar una noticia publicada al principio de la noche con el resumen del día siguiente, hay que comprobar si ambas utilizan datos del mismo momento.",
+    "So when comparing a story published early in the evening with the next day's round-up, check whether both use figures from the same stage."
+   ]
+  ],
+  [
+   [
+    "Supón que, al mirar una tabla, ves primero 202 y luego 107, pero no sabes qué significan esos números.",
+    "Suppose you look at a table and see 202 followed by 107, but you do not know what those numbers mean."
+   ],
+   [
+    "Si lees el encabezado de la columna, puedes comprobar que son escaños y que las dos cifras se refieren al mismo Congreso.",
+    "If you read the column heading, you can check that they are seats and that both figures refer to the same Congress."
+   ],
+   [
+    "Esa comprobación te permite compararlas sin confundirlas con los porcentajes de voto.",
+    "That check lets you compare them without confusing them with vote shares."
+   ]
+  ],
+  [
+   [
+    "En el caso de 1982, sabemos qué ocurrió una vez terminado el recuento y quién llegó al Gobierno.",
+    "In the case of 1982, we know what happened once the count was over and who came to power."
+   ],
+   [
+    "Si ves la grabación, puedes apuntar por separado los nombres de los partidos, los escaños y las palabras que usa el periodista para explicar el resultado.",
+    "If you watch the recording, you can note down the party names, the seats and the words the journalist uses to explain the result separately."
+   ],
+   [
+    "Por ejemplo, si oyes que un partido ha conseguido el mayor número de votos, busca después cuántos diputados tendrá.",
+    "For example, if you hear that a party won the most votes, then look for how many MPs it will have."
+   ],
+   [
+    "De ese modo, puedes seguir el paso de los votos a los escaños y entender mejor por qué una noche electoral tiene varias noticias distintas.",
+    "That way, you can follow how votes translate into seats and better understand why election night produces several different stories."
+   ]
+  ]
+ ],
+ "questions": [
+  {
+   "q": "¿Cuántos escaños obtuvo el PSOE?",
+   "options": [
+    "107.",
+    "202.",
+    "176."
+   ],
+   "a": 1
+  },
+  {
+   "q": "¿Quién presenta los resultados en la grabación mencionada?",
+   "options": [
+    "Felipe González.",
+    "Adolfo Suárez.",
+    "Ladislao Azcona."
+   ],
+   "a": 2
+  },
+  {
+   "q": "¿Qué mide el porcentaje de participación?",
+   "options": [
+    "Qué parte de las personas con derecho a voto votó.",
+    "Cuántos escaños ganó el primer partido.",
+    "El apoyo de un solo partido."
+   ],
+   "a": 0
+  },
+  {
+   "q": "¿Por qué puede cambiar una cifra publicada al principio de la noche?",
+   "options": [
+    "Porque el Congreso cambia de tamaño.",
+    "Porque aún quedan votos por contar.",
+    "Porque todos los partidos ganan escaños a la vez."
+   ],
+   "a": 1
+  },
+  {
+   "q": "¿Qué cifra conviene mirar para saber si un partido puede apoyar solo una investidura?",
+   "options": [
+    "El número de provincias.",
+    "El porcentaje de participación.",
+    "El número de escaños."
+   ],
+   "a": 2
+  }
+ ],
+ "glossary": {
+  "mayoría": [
+   "la mayoría absoluta",
+   "absolute majority (in «mayoría absoluta»)"
+  ],
+  "absoluta": [
+   "la mayoría absoluta",
+   "absolute majority (in «mayoría absoluta»)"
+  ],
+  "recuento": [
+   "el recuento",
+   "count (in «el recuento»)"
+  ],
+  "participación": [
+   "la participación",
+   "turnout"
+  ],
+  "cada": [
+   "la candidatura",
+   "list of candidates (in «cada candidatura»)"
+  ],
+  "candidatura": [
+   "la candidatura",
+   "list of candidates (in «cada candidatura»)"
+  ],
+  "sacar": [
+   "sacar adelante",
+   "to get through (in «sacar adelante»)"
+  ],
+  "adelante": [
+   "sacar adelante",
+   "to get through (in «sacar adelante»)"
+  ]
+ },
+ "practice": true,
+ "id": "t24",
+ "source": {
+  "name": "RTVE (27/10/2022) y Capitol (resultados de 1982)",
+  "url": "https://www.rtve.es/rtve/20221027/vuelve-ver-noche-todos-elecciones-82/2407055.shtml"
+ },
+ "note": "Written for the app (drafted with ChatGPT, checked). Facts from the linked source."
+}

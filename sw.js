@@ -7,7 +7,7 @@
   until a running session or drill has ended.
 */
 
-const VERSION = '304ff0cbf9';
+const VERSION = '1f92392613';
 const FILES = [
   "./",
   "./css/app.css",
@@ -71,6 +71,19 @@ const FILES = [
   "./data/reading/t13.json",
   "./data/reading/t14.json",
   "./data/reading/t15.json",
+  "./data/reading/t16.json",
+  "./data/reading/t17.json",
+  "./data/reading/t18.json",
+  "./data/reading/t19.json",
+  "./data/reading/t20.json",
+  "./data/reading/t21.json",
+  "./data/reading/t22.json",
+  "./data/reading/t23.json",
+  "./data/reading/t24.json",
+  "./data/reading/t25.json",
+  "./data/reading/t26.json",
+  "./data/reading/t27.json",
+  "./data/reading/t28.json",
   "./fonts/newsreader-latin-400-italic.woff2",
   "./fonts/newsreader-latin-400-normal.woff2",
   "./fonts/newsreader-latin-500-normal.woff2",

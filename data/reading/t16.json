@@ -1,0 +1,176 @@
+{
+ "title": "La compra cuesta más que hace un año",
+ "en": "The weekly shop costs more than a year ago",
+ "level": "A2",
+ "topic": "economics",
+ "paragraphs": [
+  [
+   [
+    "El Instituto Nacional de Estadística publicó los datos de los precios en España correspondientes a octubre de 2026.",
+    "Spain's National Statistics Institute published price figures for October 2026."
+   ],
+   [
+    "Los precios eran, de media, un 4,9 % más altos que en octubre de 2025.",
+    "Prices were, on average, 4.9% higher than in October 2025."
+   ],
+   [
+    "En septiembre, la subida anual también fue del 4,9 %.",
+    "In September, the annual increase was also 4.9%."
+   ],
+   [
+    "El porcentaje fue el mismo en los dos meses.",
+    "The percentage was the same in both months."
+   ]
+  ],
+  [
+   [
+    "Para entender el dato, pensemos en una compra que costaba cien euros hace un año.",
+    "To understand the figure, imagine a shopping basket that cost €100 a year ago."
+   ],
+   [
+    "Si el precio de esa compra sube un 4,9 %, ahora cuesta 104,90 euros.",
+    "If the cost of that basket rises by 4.9%, it now costs €104.90."
+   ],
+   [
+    "Este ejemplo sirve para entender el porcentaje, pero cada familia compra cosas distintas.",
+    "This example helps explain the percentage, but every family buys different things."
+   ]
+  ],
+  [
+   [
+    "Imagina que haces la compra los sábados y siempre llevas una lista.",
+    "Imagine you do your shopping on Saturdays and always take a list."
+   ],
+   [
+    "Una semana ves que el arroz está más caro, pero que las manzanas están de oferta.",
+    "One week you see that rice is more expensive, but apples are on special offer."
+   ],
+   [
+    "A final de mes, puedes mirar los recibos y comparar los precios de los mismos productos.",
+    "At the end of the month, you can look at your receipts and compare the prices of the same products."
+   ],
+   [
+    "Si un día compras más cosas de lo normal, el total también puede ser mayor.",
+    "If you buy more things than usual one day, the total may also be higher."
+   ]
+  ],
+  [
+   [
+    "También es importante mirar las fechas.",
+    "It is also important to look at the dates."
+   ],
+   [
+    "El dato de octubre compara ese mes con octubre del año anterior.",
+    "The October figure compares that month with October of the previous year."
+   ],
+   [
+    "El dato de septiembre compara septiembre con el mismo mes del año anterior.",
+    "The September figure compares September with the same month of the previous year."
+   ],
+   [
+    "Aunque los dos porcentajes son iguales, un producto puede tener un precio distinto en septiembre y en octubre.",
+    "Even though the two percentages are the same, a product can have a different price in September and October."
+   ]
+  ],
+  [
+   [
+    "La próxima vez que veas una noticia sobre los precios, fíjate en los meses que compara.",
+    "Next time you see a news story about prices, pay attention to the months it compares."
+   ],
+   [
+    "Después, puedes guardar el recibo de una compra que haces a menudo para comparar los precios más adelante.",
+    "You can then keep the receipt from a shop you do regularly so you can compare prices later."
+   ]
+  ],
+  [
+   [
+    "Si comparas dos recibos, busca también el tamaño del paquete.",
+    "If you compare two receipts, check the packet size as well."
+   ],
+   [
+    "A veces dos paquetes tienen el mismo precio, pero uno trae menos cantidad.",
+    "Sometimes two packets have the same price, but one contains less."
+   ]
+  ]
+ ],
+ "questions": [
+  {
+   "q": "¿Cuánto más altos eran los precios en octubre de 2026?",
+   "options": [
+    "Un 4,9 % de media.",
+    "Un 9,4 % de media.",
+    "Un 0,49 % de media."
+   ],
+   "a": 0
+  },
+  {
+   "q": "¿Cuánto cuesta la compra del ejemplo después de la subida?",
+   "options": [
+    "100,49 euros.",
+    "104,90 euros.",
+    "109,40 euros."
+   ],
+   "a": 1
+  },
+  {
+   "q": "¿Qué producto está de oferta?",
+   "options": [
+    "El arroz.",
+    "El pan.",
+    "Las manzanas."
+   ],
+   "a": 2
+  },
+  {
+   "q": "¿Con qué mes se compara octubre de 2026?",
+   "options": [
+    "Con septiembre de 2026.",
+    "Con octubre de 2025.",
+    "Con noviembre de 2025."
+   ],
+   "a": 1
+  },
+  {
+   "q": "¿Para qué puedes guardar el recibo?",
+   "options": [
+    "Para comparar los precios más adelante.",
+    "Para saber cuándo publican los datos.",
+    "Para pedir una lista de productos."
+   ],
+   "a": 0
+  }
+ ],
+ "glossary": {
+  "media": [
+   "de media",
+   "on average (in «de media»)"
+  ],
+  "subida": [
+   "la subida",
+   "the increase (in «la subida»)"
+  ],
+  "están": [
+   "estar de oferta",
+   "to be on special offer (in «están de oferta»)"
+  ],
+  "oferta": [
+   "estar de oferta",
+   "to be on special offer (in «están de oferta»)"
+  ],
+  "recibos": [
+   "el recibo",
+   "receipt (in «los recibos»)"
+  ],
+  "fíjate": [
+   "fijarse en",
+   "to pay attention to (in «fíjate en»)"
+  ]
+ },
+ "practice": true,
+ "id": "t16",
+ "source": {
+  "name": "INE, IPC de octubre de 2026 (13/11/2026)",
+  "url": "https://www.ine.es/dyngs/Prensa/IPC1026.htm"
+ },
+ "note": "Written for the app (drafted with ChatGPT, checked). Facts from the linked source."
+}

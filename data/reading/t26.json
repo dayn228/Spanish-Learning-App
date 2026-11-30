@@ -1,0 +1,176 @@
+{
+ "title": "29N: el PP gana y Vox crece",
+ "en": "29 November: the PP wins and Vox gains seats",
+ "level": "A2",
+ "topic": "politics",
+ "paragraphs": [
+  [
+   [
+    "España celebró elecciones generales el domingo 29 de noviembre de 2026.",
+    "Spain held a general election on Sunday 29 November 2026."
+   ],
+   [
+    "El lunes por la mañana ya se conocían los resultados provisionales del Congreso.",
+    "By Monday morning, the provisional results for Congress were known."
+   ],
+   [
+    "El Partido Popular, o PP, quedó en primer lugar con 132 escaños.",
+    "The People's Party, or PP, came first with 132 seats."
+   ],
+   [
+    "El PSOE consiguió 116 y Vox obtuvo 52.",
+    "The PSOE won 116 and Vox won 52."
+   ]
+  ],
+  [
+   [
+    "En el Congreso hay 350 escaños.",
+    "There are 350 seats in Congress."
+   ],
+   [
+    "Para tener mayoría absoluta hacen falta al menos 176.",
+    "An absolute majority requires at least 176."
+   ],
+   [
+    "El PP, por sí solo, se quedó a 44 escaños de esa cifra.",
+    "On its own, the PP fell 44 seats short of that figure."
+   ],
+   [
+    "Si se suman los 132 del PP y los 52 de Vox, salen 184.",
+    "Adding the PP's 132 and Vox's 52 gives 184."
+   ],
+   [
+    "Algunos medios hablaron de 186 porque añadieron los dos escaños de la candidatura UPN-PP de Navarra.",
+    "Some media reported 186 because they included the two seats won by the UPN–PP list in Navarre."
+   ]
+  ],
+  [
+   [
+    "Para entender el cambio, podemos comparar el resultado con el de 2023.",
+    "To understand the change, we can compare the result with 2023."
+   ],
+   [
+    "El PP ganó las dos elecciones, pero esta vez consiguió cinco escaños menos.",
+    "The PP won both elections, but it gained five fewer seats this time."
+   ],
+   [
+    "El PSOE también perdió cinco escaños, mientras que Vox pasó de 33 a 52.",
+    "The PSOE also lost five seats, while Vox went from 33 to 52."
+   ],
+   [
+    "Ese aumento explica por qué ahora los dos partidos de la derecha pueden sumar una mayoría.",
+    "That increase explains why the two parties on the right can now reach a majority together."
+   ]
+  ],
+  [
+   [
+    "Antes de las elecciones, el Gobierno tuvo problemas para conseguir apoyo en el Congreso para dos decretos sobre vivienda.",
+    "Before the election, the government struggled to get support in Congress for two housing decrees."
+   ],
+   [
+    "Pedro Sánchez adelantó las elecciones después de ese fracaso.",
+    "Pedro Sánchez called an early election after that setback."
+   ],
+   [
+    "Ahora los partidos tienen que hablar sobre quién puede formar Gobierno y con qué apoyos.",
+    "The parties now need to discuss who can form a government and with whose support."
+   ],
+   [
+    "La próxima votación importante será la investidura, en la que los diputados votarán sobre una candidatura a la presidencia del Gobierno.",
+    "The next important vote will be the investiture, in which MPs will vote on a candidate for prime minister."
+   ],
+   [
+    "Hasta esa votación, los escaños indican qué acuerdos son posibles y cuántos votos podría reunir cada candidato.",
+    "Until that vote, the seats show what deals are possible and how many votes each candidate might secure."
+   ]
+  ]
+ ],
+ "questions": [
+  {
+   "q": "¿Cuántos escaños obtuvo el PP?",
+   "options": [
+    "132.",
+    "176.",
+    "184."
+   ],
+   "a": 0
+  },
+  {
+   "q": "¿Cuántos escaños hacen falta para la mayoría absoluta?",
+   "options": [
+    "132.",
+    "176.",
+    "186."
+   ],
+   "a": 1
+  },
+  {
+   "q": "¿Cuántos escaños ganaron el PP y Vox juntos sin contar UPN-PP?",
+   "options": [
+    "176.",
+    "186.",
+    "184."
+   ],
+   "a": 2
+  },
+  {
+   "q": "¿Qué partido pasó de 33 a 52 escaños?",
+   "options": [
+    "El PSOE.",
+    "Vox.",
+    "El PP."
+   ],
+   "a": 1
+  },
+  {
+   "q": "¿Sobre qué tema eran los dos decretos mencionados?",
+   "options": [
+    "Sobre impuestos.",
+    "Sobre transporte.",
+    "Sobre vivienda."
+   ],
+   "a": 2
+  }
+ ],
+ "glossary": {
+  "resultados": [
+   "el resultado provisional",
+   "provisional result (in «los resultados provisionales»)"
+  ],
+  "provisionales": [
+   "el resultado provisional",
+   "provisional result (in «los resultados provisionales»)"
+  ],
+  "escaños": [
+   "el escaño",
+   "seat"
+  ],
+  "mayoría": [
+   "la mayoría absoluta",
+   "absolute majority (in «mayoría absoluta»)"
+  ],
+  "absoluta": [
+   "la mayoría absoluta",
+   "absolute majority (in «mayoría absoluta»)"
+  ],
+  "adelantó": [
+   "adelantar las elecciones",
+   "to call an early election (in «adelantó las elecciones»)"
+  ],
+  "elecciones": [
+   "adelantar las elecciones",
+   "to call an early election (in «adelantó las elecciones»)"
+  ],
+  "investidura": [
+   "la investidura",
+   "investiture vote (in «la investidura»)"
+  ]
+ },
+ "practice": true,
+ "id": "t26",
+ "source": {
+  "name": "Agencia EFE y DatosRTVE (30/11/2026), RTVE Noticias (05/10/2026)",
+  "url": "https://efe.com/espana/2026-11-30/pp-gana-elecciones-mayoria-vox/"
+ },
+ "note": "Written for the app (drafted with ChatGPT, checked). Facts from the linked source."
+}

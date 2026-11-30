@@ -26,7 +26,7 @@ JavaScript; no framework.
   reviews first, 70% from focus topics. Forgiving streak with freezes.
 - **Grammar:** 14 units (A1–B1), 393 exercises, mastery proportional to accuracy, mistakes
   practised more. Verb trainer: present, preterite, imperfect.
-- **Listening and reading:** dictation, which-word, sound pairs; 15 texts A1–B2 with word,
+- **Listening and reading:** dictation, which-word, sound pairs; 28 texts A1–B2 with word,
   sentence and full translations and questions.
 - **Backend (optional):** Drive backups per learner, AI exercises, words and texts set in
   each learner's interests, real news, the owner's own articles via a Drive inbox.

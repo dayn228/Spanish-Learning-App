@@ -14,7 +14,7 @@ the repo; write originals. The owner's downloaded articles go into the Drive inb
   economics, politics, news; A2–B1), 7 lifestyle packs (music, fashion, beauty, sport,
   self-care, trips, books; A2), TV series and crime (A2–B1).
 - 14 grammar units, 393 exercises: u01–u08 A1, u09–u12 A2, u13–u14 B1.
-- 15 texts: t01–t06 A1–A2, t07–t09 B1, t10 B2, t11–t12 A2, t13–t15 B1 (Breaking Bad, Dexter, El mentalista; facts from Wikipedia, cited).
+- 28 texts: t01–t06 A1–A2, t07–t09 B1, t10 B2, t11–t12 A2, t13–t15 B1 (Breaking Bad, Dexter, El mentalista; facts from Wikipedia, cited), t16–t28 A2–B1 (prices, budgets, Spanish elections 1933–2026; drafted with ChatGPT, fact-checked, sources linked).
 
 ## Topics and words (`data/core/*.json`, `data/packs/*.json`)
 

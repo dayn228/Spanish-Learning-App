@@ -1,0 +1,176 @@
+{
+ "title": "Dos pisos y un solo presupuesto",
+ "en": "Two flats and one budget",
+ "level": "A2",
+ "topic": "economics",
+ "paragraphs": [
+  [
+   [
+    "Lucía trabaja en Málaga y quiere mudarse a un piso más cerca de su oficina.",
+    "Lucía works in Málaga and wants to move to a flat closer to her office."
+   ],
+   [
+    "Tiene dos visitas el sábado y lleva una libreta para apuntar los precios.",
+    "She has two viewings on Saturday and takes a notebook to write down the prices."
+   ],
+   [
+    "Quiere saber cuánto va a gastar cada mes en total.",
+    "She wants to know how much she will spend each month in total."
+   ]
+  ],
+  [
+   [
+    "El primer piso cuesta setecientos euros al mes.",
+    "The first flat costs €700 a month."
+   ],
+   [
+    "Está lejos de la oficina, pero hay una parada de autobús en la misma calle.",
+    "It is far from the office, but there is a bus stop on the same street."
+   ],
+   [
+    "Lucía tendría que comprar un abono de transporte de cuarenta euros al mes.",
+    "Lucía would have to buy a travel pass for €40 a month."
+   ],
+   [
+    "La dueña le dice que el agua está incluida en el precio.",
+    "The owner tells her that water is included in the price."
+   ]
+  ],
+  [
+   [
+    "El segundo piso cuesta setecientos veinte euros y está a diez minutos a pie de la oficina.",
+    "The second flat costs €720 and is a ten-minute walk from the office."
+   ],
+   [
+    "Lucía podría ir andando al trabajo todos los días.",
+    "Lucía could walk to work every day."
+   ],
+   [
+    "En ese piso, el agua se paga aparte y suele costar unos veinte euros al mes.",
+    "In that flat, water is paid separately and usually costs about €20 a month."
+   ]
+  ],
+  [
+   [
+    "En casa, Lucía apunta cuánto pagaría cada mes por el alquiler, el agua y el transporte al trabajo.",
+    "At home, Lucía notes how much she would pay each month for rent, water and travel to work."
+   ],
+   [
+    "Con los datos que tiene, la suma de esos gastos es de unos setecientos cuarenta euros en los dos casos.",
+    "Based on the figures she has, those expenses add up to around €740 in both cases."
+   ],
+   [
+    "Todavía necesita saber cuánto cuesta la luz, porque no está incluida en ninguno de los dos pisos.",
+    "She still needs to find out how much electricity costs because it is included in neither flat."
+   ]
+  ],
+  [
+   [
+    "Antes de decidir, Lucía también quiere visitar los dos barrios por la tarde.",
+    "Before deciding, Lucía also wants to visit both neighbourhoods in the afternoon."
+   ],
+   [
+    "Quiere ver si hay tiendas cerca y si las calles son tranquilas cuando vuelve del trabajo.",
+    "She wants to see whether there are shops nearby and whether the streets are quiet when she comes home from work."
+   ]
+  ],
+  [
+   [
+    "En uno de los barrios hay una panadería cerca del portal.",
+    "In one of the neighbourhoods there is a bakery near the building entrance."
+   ],
+   [
+    "En el otro, Lucía encuentra un supermercado de camino desde la oficina.",
+    "In the other, Lucía finds a supermarket on the way from her office."
+   ],
+   [
+    "Anota las dos cosas en la libreta y decide volver el lunes para ver cómo es el barrio en un día de trabajo.",
+    "She notes both things in her notebook and decides to return on Monday to see what the neighbourhood is like on a working day."
+   ]
+  ]
+ ],
+ "questions": [
+  {
+   "q": "¿Dónde trabaja Lucía?",
+   "options": [
+    "En Sevilla.",
+    "En Málaga.",
+    "En Granada."
+   ],
+   "a": 1
+  },
+  {
+   "q": "¿Qué está incluido en el primer piso?",
+   "options": [
+    "El agua.",
+    "La luz.",
+    "El abono de transporte."
+   ],
+   "a": 0
+  },
+  {
+   "q": "¿Cómo podría llegar al trabajo desde el segundo piso?",
+   "options": [
+    "En tren.",
+    "En autobús.",
+    "A pie."
+   ],
+   "a": 2
+  },
+  {
+   "q": "¿Cuánto calcula que suman los gastos que ya conoce?",
+   "options": [
+    "Unos 740 euros en cada caso.",
+    "Unos 720 euros en cada caso.",
+    "Unos 700 euros en cada caso."
+   ],
+   "a": 0
+  },
+  {
+   "q": "¿Qué gasto necesita comprobar todavía?",
+   "options": [
+    "El alquiler.",
+    "La luz.",
+    "El agua."
+   ],
+   "a": 1
+  }
+ ],
+ "glossary": {
+  "mudarse": [
+   "mudarse",
+   "to move house"
+  ],
+  "apuntar": [
+   "apuntar",
+   "to write down"
+  ],
+  "parada": [
+   "la parada de autobús",
+   "bus stop (in «una parada de autobús»)"
+  ],
+  "autobús": [
+   "la parada de autobús",
+   "bus stop (in «una parada de autobús»)"
+  ],
+  "pie": [
+   "a pie",
+   "on foot (in «a pie»)"
+  ],
+  "se": [
+   "pagar aparte",
+   "to pay separately (in «se paga aparte»)"
+  ],
+  "paga": [
+   "pagar aparte",
+   "to pay separately (in «se paga aparte»)"
+  ],
+  "aparte": [
+   "pagar aparte",
+   "to pay separately (in «se paga aparte»)"
+  ]
+ },
+ "practice": true,
+ "id": "t18",
+ "note": "Written for the app (drafted with ChatGPT, checked)."
+}

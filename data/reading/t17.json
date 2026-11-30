@@ -1,0 +1,210 @@
+{
+ "title": "Qué significa que la inflación siga en el 4,9 %",
+ "en": "What it means when inflation stays at 4.9%",
+ "level": "B1",
+ "topic": "economics",
+ "paragraphs": [
+  [
+   [
+    "En octubre de 2026, la inflación anual en España fue del 4,9 %, según el Instituto Nacional de Estadística.",
+    "In October 2026, annual inflation in Spain was 4.9%, according to the National Statistics Institute."
+   ],
+   [
+    "La tasa fue la misma que en septiembre, un detalle que puede resultar confuso si solo leemos el titular.",
+    "The rate was the same as in September, a detail that can be confusing if we only read the headline."
+   ],
+   [
+    "Cada tasa anual compara los precios de un mes con los del mismo mes del año anterior.",
+    "Each annual rate compares prices in a given month with prices in the same month of the previous year."
+   ],
+   [
+    "Para saber qué pasó entre septiembre y octubre de 2026, habría que consultar la variación mensual.",
+    "To find out what happened between September and October 2026, we would need to look at the monthly change."
+   ]
+  ],
+  [
+   [
+    "Imagina que pagabas cincuenta euros al mes por un abono de transporte y que, al cabo de un año, pasó a costar cincuenta y dos.",
+    "Imagine you used to pay fifty euros a month for a travel pass and that, after a year, it went up to fifty-two."
+   ],
+   [
+    "En tu presupuesto, ese cambio se traduce en dos euros más cada mes y en veinticuatro euros más si el nuevo precio se mantiene durante doce meses.",
+    "In your budget, that change works out at two euros more each month, or twenty-four euros more if the new price stays the same for twelve months."
+   ],
+   [
+    "Es una cuenta sencilla porque solo estamos siguiendo el precio de un servicio.",
+    "It is a straightforward calculation because we are only tracking the price of one service."
+   ],
+   [
+    "El índice de precios de consumo, conocido como IPC, reúne muchos productos y servicios para ofrecer una visión más amplia.",
+    "The consumer price index, known as the CPI, brings together many goods and services to give a broader picture."
+   ]
+  ],
+  [
+   [
+    "El IPC utiliza una cesta de la compra que representa los hábitos de consumo de los hogares.",
+    "The CPI uses a basket of goods and services that represents household spending habits."
+   ],
+   [
+    "Los distintos gastos tienen un peso diferente dentro del índice, según la parte del presupuesto que suelen ocupar.",
+    "Different expenses carry different weights in the index, depending on the share of the budget they typically account for."
+   ],
+   [
+    "Por eso, un cambio de precio en algo que supone una parte importante del gasto puede influir más en el resultado.",
+    "This means a price change in something that accounts for a large share of spending can have a greater effect on the result."
+   ],
+   [
+    "Además, dos hogares pueden notar subidas diferentes, porque sus gastos se reparten de forma distinta.",
+    "Two households may also feel different price increases because they spend their money in different ways."
+   ]
+  ],
+  [
+   [
+    "Piensa en dos personas que viven en la misma ciudad y tienen ingresos parecidos.",
+    "Think of two people who live in the same city and have similar incomes."
+   ],
+   [
+    "Una va al trabajo en autobús y dedica buena parte de su dinero al alquiler.",
+    "One takes the bus to work and spends a large share of their money on rent."
+   ],
+   [
+    "La otra comparte piso, paga menos por la vivienda y usa el coche todos los días.",
+    "The other shares a flat, pays less for housing and uses a car every day."
+   ],
+   [
+    "Si sube el combustible, es probable que la segunda lo note antes en su presupuesto.",
+    "If fuel prices rise, the second person is likely to feel it in their budget sooner."
+   ],
+   [
+    "La primera estará más pendiente de cuánto le cuesta renovar el contrato de alquiler.",
+    "The first person will pay closer attention to how much it costs to renew their tenancy agreement."
+   ]
+  ],
+  [
+   [
+    "Conviene distinguir también entre una bajada de la inflación y una bajada de los precios.",
+    "It is also worth distinguishing between a fall in inflation and a fall in prices."
+   ],
+   [
+    "Si la tasa anual pasa del cinco al tres por ciento, los precios siguen por encima de los del mismo mes del año anterior, aunque la subida anual sea menor.",
+    "If the annual rate falls from five to three per cent, prices are still higher than in the same month of the previous year, although the annual increase is smaller."
+   ],
+   [
+    "Para interpretar bien una noticia, fíjate primero en el periodo de comparación y después en qué gastos han contribuido más al cambio.",
+    "To interpret a news story properly, first check the comparison period and then look at which expenses contributed most to the change."
+   ],
+   [
+    "Así podrás relacionar el dato general con lo que ves en tus propios recibos.",
+    "That way, you can relate the overall figure to what you see on your own receipts."
+   ]
+  ],
+  [
+   [
+    "El titular ofrece una cifra para todo el país, pero tu presupuesto depende de tus propias decisiones y circunstancias.",
+    "The headline gives a figure for the whole country, but your budget depends on your own decisions and circumstances."
+   ],
+   [
+    "Si guardas varios recibos, compara productos del mismo tamaño y anota cuándo se aplicó un descuento.",
+    "If you keep several receipts, compare products of the same size and note when a discount was applied."
+   ],
+   [
+    "Eso te ayudará a entender por qué una compra concreta te costó más o menos de lo habitual.",
+    "That will help you understand why a particular shop cost you more or less than usual."
+   ]
+  ],
+  [
+   [
+    "Un recibo individual puede ayudarte a entender tus gastos, mientras que el IPC permite comparar la evolución general de los precios a lo largo del tiempo.",
+    "An individual receipt can help you understand your spending, whereas the CPI lets you compare how prices have changed overall over time."
+   ]
+  ]
+ ],
+ "questions": [
+  {
+   "q": "¿Qué dato permite comparar los precios de septiembre y octubre de 2026?",
+   "options": [
+    "La variación mensual.",
+    "La tasa anual de septiembre.",
+    "La tasa anual de octubre."
+   ],
+   "a": 0
+  },
+  {
+   "q": "¿Cuánto más cuesta el abono en doce meses con el nuevo precio?",
+   "options": [
+    "Dos euros.",
+    "Doce euros.",
+    "Veinticuatro euros."
+   ],
+   "a": 2
+  },
+  {
+   "q": "¿Qué influye en el peso de un gasto dentro del IPC?",
+   "options": [
+    "El día del mes en que se paga.",
+    "La parte del presupuesto que suele ocupar.",
+    "El número de tiendas que lo ofrecen."
+   ],
+   "a": 1
+  },
+  {
+   "q": "¿Por qué puede notar antes la subida del combustible la segunda persona?",
+   "options": [
+    "Porque va al trabajo en autobús.",
+    "Porque dedica más dinero al alquiler.",
+    "Porque utiliza el coche a diario."
+   ],
+   "a": 2
+  },
+  {
+   "q": "¿Qué significa que la tasa anual baje del cinco al tres por ciento?",
+   "options": [
+    "Que los precios siguen por encima de los del mismo mes del año anterior.",
+    "Que han vuelto al nivel del año anterior.",
+    "Que han bajado un tres por ciento en un mes."
+   ],
+   "a": 0
+  }
+ ],
+ "glossary": {
+  "tasa": [
+   "la tasa",
+   "the rate (in «la tasa»)"
+  ],
+  "variación": [
+   "la variación mensual",
+   "the monthly change (in «la variación mensual»)"
+  ],
+  "mensual": [
+   "la variación mensual",
+   "the monthly change (in «la variación mensual»)"
+  ],
+  "abono": [
+   "el abono de transporte",
+   "travel pass (in «un abono de transporte»)"
+  ],
+  "transporte": [
+   "el abono de transporte",
+   "travel pass (in «un abono de transporte»)"
+  ],
+  "se": [
+   "traducirse en",
+   "to work out at (in «se traduce en»)"
+  ],
+  "traduce": [
+   "traducirse en",
+   "to work out at (in «se traduce en»)"
+  ],
+  "hogares": [
+   "el hogar",
+   "household (in «los hogares»)"
+  ]
+ },
+ "practice": true,
+ "id": "t17",
+ "source": {
+  "name": "INE, IPC de octubre de 2026 (13/11/2026)",
+  "url": "https://www.ine.es/dyngs/Prensa/IPC1026.htm"
+ },
+ "note": "Written for the app (drafted with ChatGPT, checked). Facts from the linked source."
+}
